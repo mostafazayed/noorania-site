@@ -30,7 +30,7 @@ STORE_TEXTS = APP / "store" / "appstore" / "appstore-texts.json"
 SITE = "https://www.noorania.org"
 GA_ID = "G-FK8Z8PG734"  # the Analytics tag the Google Sites version already loaded
 APPLE_ID = "6804581435"
-APPLE_PT = ""  # App Store Connect provider token; ct= is only counted when pt is set
+APPLE_PT = "129351695"  # App Store Connect provider token (Analytics > Campaigns)
 PLAY_ID = "com.flycats.noorania_app"
 SUPPORT_EMAIL = "mostafa@noorania.org"
 PRIVACY_URL = "https://mostafazayed.github.io/noorania/privacy.html"
@@ -105,10 +105,8 @@ def paragraphs(text):
 
 
 def apple_link(campaign):
-    params = f"?ct={campaign}"
-    if APPLE_PT:
-        params = f"?pt={APPLE_PT}&ct={campaign}"
-    return f"https://apps.apple.com/app/id{APPLE_ID}{params}"
+    # The shape App Store Connect's "Generate Campaign Link" produces.
+    return f"https://apps.apple.com/app/apple-store/id{APPLE_ID}?pt={APPLE_PT}&ct={campaign}&mt=8"
 
 
 def play_link(campaign):
@@ -473,6 +471,47 @@ def not_found_page(ctx):
                 extra_head='<meta name="robots" content="noindex">\n')
 
 
+def smart_link_page(ctx):
+    """noorania.org/app?src=NAME: one link for any phone.
+
+    iPhone/iPad goes to the App Store with ct=NAME, Android to Google Play with
+    utm_campaign=NAME, anything else sees both buttons carrying the same name.
+    """
+    apple = f"https://apps.apple.com/app/apple-store/id{APPLE_ID}?pt={APPLE_PT}&mt=8&ct="
+    play = f"https://play.google.com/store/apps/details?id={PLAY_ID}&referrer="
+    script = f"""<script>
+(function () {{
+  var raw = new URLSearchParams(location.search).get('src') || 'link';
+  var src = raw.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40) || 'link';
+  var medium = src.split('_')[0];
+  var apple = '{apple}' + src;
+  var play = '{play}' + encodeURIComponent('utm_source=' + medium + '&utm_medium=link&utm_campaign=' + src);
+  document.getElementById('apple').href = apple;
+  document.getElementById('play').href = play;
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(ua);
+  if (window.gtag) gtag('event', 'app_link', {{ src: src, platform: ios ? 'ios' : android ? 'android' : 'other' }});
+  if (ios) setTimeout(function () {{ location.replace(apple); }}, 150);
+  else if (android) setTimeout(function () {{ location.replace(play); }}, 150);
+}})();
+</script>"""
+    body = f"""<section class="hero">
+  <h1>📱 تطبيق القاعدة النورانية</h1>
+  <p>Noorani Qaida app · Android &amp; iPhone</p>
+</section>
+<section class="app-cta" id="app">
+  <h2>حمّل التطبيق مجاناً</h2>
+  <p>Free to download, in 15 languages.</p>
+  <a class="store-btn play" id="play" href="{esc(play_link('link'))}">▶ Google Play</a>
+  <a class="store-btn apple" id="apple" href="{esc(apple_link('link'))}"> App Store</a>
+</section>
+{script}"""
+    return page(ctx, lang="ar", path="app", title="تحميل تطبيق القاعدة النورانية | Noorani Qaida app",
+                description="حمّل تطبيق القاعدة النورانية للأندرويد والآيفون.", body=body,
+                extra_head='<meta name="robots" content="noindex">\n')
+
+
 def load_context():
     lessons = json.loads((ROOT / "data" / "lessons.json").read_text(encoding="utf-8"))
     lessons.sort(key=lambda x: x["n"])
@@ -537,6 +576,7 @@ def main():
     for slug, n in LEGACY_LESSON_SLUGS.items():
         write(f"{slug}.html", redirect_page(f"{SITE}/lesson-{n}", f"الدرس {AR_ORDINALS[n - 1]}"))
     write("404.html", not_found_page(ctx))
+    write("app.html", smart_link_page(ctx))
 
     entries = []
     for path, alts in sitemap:
