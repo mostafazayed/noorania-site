@@ -32,7 +32,7 @@ GA_ID = "G-FK8Z8PG734"  # the Analytics tag the Google Sites version already loa
 APPLE_ID = "6804581435"
 APPLE_PT = ""  # App Store Connect provider token; ct= is only counted when pt is set
 PLAY_ID = "com.flycats.noorania_app"
-SUPPORT_EMAIL = "zayedalcatel@gmail.com"
+SUPPORT_EMAIL = "mostafa@noorania.org"
 PRIVACY_URL = "https://mostafazayed.github.io/noorania/privacy.html"
 TERMS_URL = "https://mostafazayed.github.io/noorania/terms.html"
 SUPPORT_URL = "https://mostafazayed.github.io/noorania/support.html"
