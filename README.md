@@ -36,9 +36,10 @@
 1. على GitHub أنشئ repo عامًا باسم `noorania-site` وارفع هذا المجلد.
 2. Settings ← Pages: المصدر `main` والمجلد `/docs`. ملف `docs/CNAME` فيه `www.noorania.org`.
 3. المراجعة تكون محليًا (`serve.py`) قبل الرفع: بسبب ملف `CNAME` يحوّل GitHub عنوان `mostafazayed.github.io/noorania-site` إلى `www.noorania.org`، فلا يظهر الموقع الجديد على الإنترنت إلا بعد تغيير DNS. لذلك نفّذ الخطوة 4 في نفس يوم الرفع.
-4. في GoDaddy ← DNS للدومين noorania.org:
-   - احذف سجلات Google Sites الحالية (CNAME لـ `www` يشير إلى `ghs.googlehosted.com`، وأي A records للدومين الأساسي).
-   - أضف A records للدومين الأساسي `@`: `185.199.108.153` و `185.199.109.153` و `185.199.110.153` و `185.199.111.153`.
-   - أضف CNAME: `www` ← `mostafazayed.github.io`.
-5. ارجع لإعدادات Pages وفعّل Enforce HTTPS بعد ظهور الشهادة.
+4. الدومين مسجّل في GoDaddy لكن الـ DNS يُدار من **Cloudflare** (nameservers: `cash` و`daisy.ns.cloudflare.com`). التعديل في Cloudflare ← noorania.org ← DNS:
+   - **لا تلمس** سجلات البريد: MX (`mx.zoho.com`…) وTXT (`v=spf1 include:zohomail.com`، `zoho-verification`، `google-site-verification`).
+   - عدّل سجل `www` ليصبح CNAME ← `mostafazayed.github.io`، والسحابة **رمادية (DNS only)**.
+   - للدومين الأساسي `@`: احذف سجلات Google Sites وأضف 4 سجلات A: `185.199.108.153` و `185.199.109.153` و `185.199.110.153` و `185.199.111.153`، والسحابة **رمادية**.
+   - السحابة الرمادية ضرورية حتى يصدر GitHub شهادة HTTPS. بعد ظهور الشهادة يمكن تشغيل البرتقالية مع SSL mode = Full.
+5. ارجع لإعدادات Pages (Settings ← Pages) وفعّل Enforce HTTPS بعد ظهور الشهادة (قد تأخذ حتى ساعة).
 6. في Google Search Console وBing Webmaster Tools أرسل `https://www.noorania.org/sitemap.xml`.
