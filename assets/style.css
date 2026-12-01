@@ -23,9 +23,18 @@ body {
   margin: 0;
   background: var(--page);
   color: var(--text);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 1.6;
+  font-family: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.7;
 }
+
+/* Reading text uses a naskh face: it carries tashkeel (harakat, shadda, small alif) cleanly. */
+.card p, .note, .hero p {
+  font-family: 'Noto Naskh Arabic', 'IBM Plex Sans Arabic', serif;
+  line-height: 2;
+}
+.card p { font-size: 1.12rem; }
+.note { font-size: 1.08rem; }
+.note strong { font-family: 'IBM Plex Sans Arabic', sans-serif; }
 
 a { color: var(--green-900); }
 
