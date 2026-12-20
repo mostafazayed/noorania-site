@@ -28,6 +28,7 @@ APP_STRINGS = APP / "Noorania" / "Localizable.xcstrings"
 STORE_TEXTS = APP / "store" / "appstore" / "appstore-texts.json"
 
 SITE = "https://www.noorania.org"
+INDEXNOW_KEY = "e1495479a10c04d577c0bf78d32e5653"  # public by design: Bing reads it at /<key>.txt to trust indexnow.py
 GA_ID = "G-FK8Z8PG734"  # the Analytics tag the Google Sites version already loaded
 APPLE_ID = "6804581435"
 APPLE_PT = "129351695"  # App Store Connect provider token (Analytics > Campaigns)
@@ -652,6 +653,7 @@ def main():
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     write("CNAME", "www.noorania.org\n")
     write(".nojekyll", "")
+    write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
     print(f"built {len(list(OUT.rglob('*.html')))} pages into {OUT}")
 
 
