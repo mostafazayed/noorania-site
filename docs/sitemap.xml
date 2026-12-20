@@ -4861,6 +4861,816 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/lesson-17"/>
   </url>
   <url>
+    <loc>https://www.noorania.org/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/en/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ur/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/bn/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/hi/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/fr/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/id/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ms/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/tr/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/de/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/es/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ru/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/fa/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/sw/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/zh/guide/learn-to-read-quran</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/learn-to-read-quran"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/learn-to-read-quran"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/en/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ur/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/bn/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/hi/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/fr/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/id/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ms/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/tr/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/de/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/es/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ru/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/fa/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/sw/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/zh/guide/pronunciation-app</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/pronunciation-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/pronunciation-app"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/en/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ur/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/bn/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/hi/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/fr/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/id/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ms/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/tr/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/de/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/es/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/ru/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/fa/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/sw/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
+    <loc>https://www.noorania.org/zh/guide/lesson-order</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.noorania.org/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.noorania.org/en/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.noorania.org/ur/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.noorania.org/bn/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.noorania.org/hi/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.noorania.org/fr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.noorania.org/id/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://www.noorania.org/ms/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.noorania.org/tr/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.noorania.org/de/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.noorania.org/es/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.noorania.org/ru/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.noorania.org/fa/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://www.noorania.org/sw/guide/lesson-order"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.noorania.org/zh/guide/lesson-order"/>
+  </url>
+  <url>
     <loc>https://www.noorania.org/%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7-contact-us</loc>
   </url>
 </urlset>

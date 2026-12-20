@@ -6,6 +6,11 @@
 - أبل: App Store Connect ← Analytics ← Acquisition ← **Campaigns** (الاسم يظهر بعد 5 تحميلات أو أكتر).
 - بلاي: Play Console ← تقارير الاكتساب، وGoogle Analytics ← Traffic acquisition.
 
+## وصف فيديو يوتيوب (`yt_desc`) — مستخدم فعلاً
+
+- آيفون: `https://apps.apple.com/app/apple-store/id6804581435?pt=129351695&ct=yt_desc&mt=8`
+- أندرويد: `https://play.google.com/store/apps/details?id=com.flycats.noorania_app&referrer=utm_source%3Dyoutube%26utm_campaign%3Dyt_desc`
+
 ## وصف فيديو جديد (غيّر الرقم) (`yt_new1`)
 
 - آيفون: `https://apps.apple.com/app/apple-store/id6804581435?pt=129351695&ct=yt_new1&mt=8`

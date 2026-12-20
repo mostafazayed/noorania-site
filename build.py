@@ -388,7 +388,7 @@ def arabic_index(ctx, lessons, alternates):
 
 <section class="lesson-grid" aria-label="دروس القاعدة النورانية">
 {cards}
-</section>
+</section>{guides_block(ctx, "ar")}
 
 {app_cta(ctx, "ar", "site_home", heading="📱 تطبيق القاعدة النورانية للأندرويد والآيفون",
          text="للحصول على تجربة تعليمية متكاملة مع إمكانية الاستماع الفردي لكل حرف ونطق الكلمات بدون إنترنت، حمل تطبيقنا الآن.")}"""
@@ -419,7 +419,7 @@ def other_index(ctx, lang, alternates):
 
 <section class="lesson-grid" aria-label="{esc(st.get('learn_lessons_title', lang))}">
 {cards}
-</section>
+</section>{guides_block(ctx, lang)}
 
 {app_cta(ctx, lang, f"site_{lang}_home")}"""
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": brand,
@@ -428,6 +428,98 @@ def other_index(ctx, lang, alternates):
     return page(ctx, lang=lang, path=prefix(lang), title=f"{title} – {st.get('learn_lessons_title', lang)}",
                 description=desc, body=body, alternates=alternates, wide=True,
                 extra_head=f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n')
+
+
+GUIDE_REQUIRED = ("ar", "en")  # every question page needs these two; other languages are optional
+GUIDE_FAQ_HEADING = {
+    "ar": "أسئلة شائعة", "en": "Common questions", "ur": "عام سوالات", "bn": "সাধারণ প্রশ্ন",
+    "hi": "आम सवाल", "fr": "Questions fréquentes", "id": "Pertanyaan umum", "ms": "Soalan lazim",
+    "tr": "Sık sorulan sorular", "de": "Häufige Fragen", "es": "Preguntas frecuentes",
+    "ru": "Частые вопросы", "fa": "پرسش‌های رایج", "sw": "Maswali ya kawaida", "zh": "常见问题",
+}
+
+
+def guide_langs(guide):
+    return [lang for lang in LANG_ORDER if isinstance(guide.get(lang), dict)]
+
+
+def lesson_word(ctx, lang, n):
+    return f"الدرس {n}" if lang == "ar" else ctx["strings"].lesson_label(lang, n)
+
+
+def guide_path(lang, guide):
+    return prefix(lang) + guide["slug"]
+
+
+def guide_text(ctx, lang, text):
+    """Escapes guide text and turns [[n]] into a link to lesson n."""
+    pre = "/" + prefix(lang)
+    return re.sub(r"\[\[(\d+)\]\]",
+                  lambda m: f'<a href="{pre}lesson-{m.group(1)}">{esc(lesson_word(ctx, lang, int(m.group(1))))}</a>',
+                  rich(text))
+
+
+def guide_lesson_list(ctx, lang):
+    pre = "/" + prefix(lang)
+    items = []
+    for x in ctx["lessons"]:
+        n = x["n"]
+        if lang == "ar":
+            name, line = x["short"], x["subtitle"]
+        else:
+            ex = ctx["explanations"][lang][str(n)]
+            name, line = topic_of(ex["title"]), ex.get("objective", "")
+        label = lesson_word(ctx, lang, n)
+        items.append(f'<li><a href="{pre}lesson-{n}"><strong>{esc(label)}: {rich(name)}</strong></a><br>{rich(line)}</li>')
+    return '<section class="card">\n  <ol>\n' + "\n".join(items) + "\n  </ol>\n</section>"
+
+
+def guide_page(ctx, lang, guide, alternates):
+    g = guide[lang]
+    n = guide["key"][1:]
+    blocks = []
+    if guide.get("lessonList"):
+        blocks.append(guide_lesson_list(ctx, lang))
+    for s in g["sections"]:
+        tag = "ol" if s.get("ordered") else "ul"
+        items = "\n".join(f"<li>{guide_text(ctx, lang, i)}</li>" for i in s["items"])
+        blocks.append(f'<section class="card">\n  <h2>{esc(s["heading"])}</h2>\n  <{tag}>\n{items}\n  </{tag}>\n</section>')
+    if g.get("faq"):
+        qa = "\n".join(f"  <h3>{esc(f['q'])}</h3>\n  <p>{guide_text(ctx, lang, f['a'])}</p>" for f in g["faq"])
+        blocks.append(f'<section class="card faq">\n  <h2>{esc(GUIDE_FAQ_HEADING[lang])}</h2>\n{qa}\n</section>')
+    campaign = f"site_q{n}" if lang == "ar" else f"site_{lang}_q{n}"
+    body = f"""<section class="hero">
+  <h1>{esc(g["title"])}</h1>
+  <p>{guide_text(ctx, lang, g["intro"])}</p>
+</section>
+
+{chr(10).join(blocks)}
+
+{app_cta(ctx, lang, campaign)}"""
+    extra = ""
+    if g.get("faq"):
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
+              "mainEntity": [{"@type": "Question", "name": f["q"],
+                              "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]}
+        extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+    brand = LANG_EXTRA[lang]["brand"]
+    return page(ctx, lang=lang, path=guide_path(lang, guide), title=f"{g['title']} | {brand}",
+                description=g["description"], body=body, alternates=alternates, extra_head=extra,
+                breadcrumb=[(brand, url_for(prefix(lang))), (g["title"], url_for(guide_path(lang, guide)))])
+
+
+def guides_block(ctx, lang):
+    guides = [g for g in ctx["guides"] if lang in guide_langs(g)]
+    if not guides:
+        return ""
+    cards = "\n".join(f"""  <a href="/{quote(guide_path(lang, g))}">
+    <h2>{esc(g[lang]["title"])}</h2>
+  </a>""" for g in guides)
+    return f"""
+
+<section class="lesson-grid" aria-label="{esc(GUIDE_FAQ_HEADING[lang])}">
+{cards}
+</section>"""
 
 
 def contact_page(ctx):
@@ -485,7 +577,11 @@ def load_context():
     store = {k: v for k, v in store_raw.items() if isinstance(v, dict)}
     promo = {k: v.get("promotionalText") for k, v in store.items()}
     css = (ROOT / "assets" / "style.css").read_bytes()
+    guides = json.loads((ROOT / "data" / "guides.json").read_text(encoding="utf-8"))
+    for g in guides:
+        assert all(lang in guide_langs(g) for lang in GUIDE_REQUIRED), f"{g['key']}: needs {GUIDE_REQUIRED}"
     return {
+        "guides": guides,
         "lessons": lessons,
         "explanations": explanations,
         "strings": Strings(),
@@ -526,6 +622,12 @@ def main():
             write(f"{lesson_path(lang, n)}.html", other_lesson(ctx, lang, n, x["video"], alts))
         for lang in LANG_ORDER:
             sitemap.append((lesson_path(lang, n), alts))
+
+    for g in ctx["guides"]:
+        alts = {lang: guide_path(lang, g) for lang in guide_langs(g)}
+        for lang in guide_langs(g):
+            write(f"{guide_path(lang, g)}.html", guide_page(ctx, lang, g, alts))
+            sitemap.append((guide_path(lang, g), alts))
 
     write(f"{CONTACT_SLUG}.html", contact_page(ctx))
     sitemap.append((CONTACT_SLUG, None))
