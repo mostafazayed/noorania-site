@@ -42,11 +42,13 @@ OLD_HOME_SLUG = "القاعدة-النورانية-دروس-تعليم-القر�
 PRIVACY_SLUG = "سياسة-الخصوصية-privacy-policy"
 TERMS_SLUG = "شروط-الاستخدام-terms-of-service"
 CONTACT_SLUG = "اتصل-بنا-contact-us"
-LEGACY_LESSON_SLUGS = {"الدرس-الخامس": 5}
 
 AR_ORDINALS = ["الأول", "الثاني", "الثالث", "الرابع", "الخامس", "السادس", "السابع", "الثامن",
                "التاسع", "العاشر", "الحادي عشر", "الثاني عشر", "الثالث عشر", "الرابع عشر",
                "الخامس عشر", "السادس عشر", "السابع عشر"]
+# Lesson URLs of the old site (/الدرس-الثاني ...). Google still lists them,
+# so each one gets a page that sends the visitor to /lesson-N.
+LEGACY_LESSON_SLUGS = {"الدرس-" + o.replace(" ", "-"): n for n, o in enumerate(AR_ORDINALS, 1)}
 
 BASE_FONTS = "family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600"
 
