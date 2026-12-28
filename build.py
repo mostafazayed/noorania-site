@@ -541,13 +541,14 @@ def contact_page(ctx):
 
 
 def redirect_page(target, title):
+    # No noindex here: Google treats an instant meta refresh as a permanent redirect
+    # and moves the old URL's place in results to the target; noindex would stop that.
     return f"""<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <title>{esc(title)}</title>
 <link rel="canonical" href="{target}">
-<meta name="robots" content="noindex">
 <meta http-equiv="refresh" content="0; url={target}">
 </head>
 <body><p><a href="{target}">{esc(title)}</a></p></body>
