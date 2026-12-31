@@ -251,6 +251,12 @@ def app_cta(ctx, lang, campaign, heading=None, text=None):
 </section>"""
 
 
+def card_script(ctx):
+    """Home pages only: the share cards in the apps point at noorania.org/?s=card."""
+    version = hashlib.md5((ROOT / "assets" / "card.js").read_bytes()).hexdigest()[:8]
+    return f'<script defer src="/assets/card.js?v={version}"></script>'
+
+
 def explanation_cards(ctx, lang, ex):
     st = ctx["strings"]
     cards = []
@@ -394,7 +400,8 @@ def arabic_index(ctx, lessons, alternates):
 </section>{guides_block(ctx, "ar")}
 
 {app_cta(ctx, "ar", "site_home", heading="📱 تطبيق القاعدة النورانية للأندرويد والآيفون",
-         text="للحصول على تجربة تعليمية متكاملة مع إمكانية الاستماع الفردي لكل حرف ونطق الكلمات بدون إنترنت، حمل تطبيقنا الآن.")}"""
+         text="للحصول على تجربة تعليمية متكاملة مع إمكانية الاستماع الفردي لكل حرف ونطق الكلمات بدون إنترنت، حمل تطبيقنا الآن.")}
+{card_script(ctx)}"""
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "القاعدة النورانية",
           "url": SITE + "/", "inLanguage": "ar"}
     return page(ctx, lang="ar", path="", title="دروس القاعدة النورانية بالنطق الصحيح | شرح مرئي وتفاعلي",
@@ -424,7 +431,8 @@ def other_index(ctx, lang, alternates):
 {cards}
 </section>{guides_block(ctx, lang)}
 
-{app_cta(ctx, lang, f"site_{lang}_home")}"""
+{app_cta(ctx, lang, f"site_{lang}_home")}
+{card_script(ctx)}"""
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": brand,
           "url": url_for(prefix(lang)), "inLanguage": lang}
     desc = ctx["promo"].get(lang) or st.get("onboardingPracticeDesc", lang)

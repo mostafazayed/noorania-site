@@ -57,3 +57,11 @@
 - أندرويد: `https://play.google.com/store/apps/details?id=com.flycats.noorania_app&referrer=utm_source%3Dteacher%26utm_campaign%3Dt_ahmed`
 
 صفحات الموقع بتستخدم `site_l1` … `site_l17` (العربي) و`site_en_l1` … (باقي اللغات) لوحدها.
+
+## بطاقات المشاركة من التطبيق (`share_card`)
+
+- البطاقة والـ QR عليهم `https://www.noorania.org/?s=card`. اللي يفتحها يلاقي زر التحميل أول الصفحة، ولينكات المتجر باسم `share_card` (الكود في `assets/card.js`).
+- **كام مشاركة:** Firebase ← Events ← `card_shared`، وفيه `action`: ‏`share` فتح نافذة المشاركة، `sent` اختار تطبيق وبعت، `save` حفظ الصورة.
+- **كام واحد فتح اللينك:** Google Analytics الموقع ← Events ← `card_visit`، و`card_store_click` لضغطات زر المتجر.
+- **كام تحميل:** بلاي: Play Console ← تقارير الاكتساب ← الحملة `share_card`. أبل: App Store Connect ← Analytics ← Campaigns ← `share_card`.
+- متغيّرش اللينك: مطبوع جوه الـ QR في صور الناس نشرتها خلاص.
